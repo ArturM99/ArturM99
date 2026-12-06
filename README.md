@@ -44,6 +44,10 @@
 * Feature engineering
 * Обучение моделей машинного обучения
 * Классификация и регрессия
+* Кластеризация и RFM-анализ
+* Прогнозирование склонности к покупке (Propensity Modeling)
+* Проверка статистических гипотез и A/B-тестирование
+* Оценка эффективности маркетинговых кампаний
 * Оценка моделей и cross-validation
 * Разработка ML-пайплайнов
 * Сохранение и повторное использование моделей
@@ -55,6 +59,25 @@
 ---
 
 ## 🚀 Избранные проекты
+
+### 🏪 [Sports Retail Customer Analytics](https://github.com/ArturM99/sports-retail-customer-analytics)
+
+Комплексный проект по анализу клиентской базы магазина спортивных товаров, сегментации клиентов, оценке маркетинговых кампаний и прогнозированию склонности к покупке.
+
+**Основные задачи и результаты:**
+
+* Анализ данных 104 437 клиентов и 780 113 товарных записей
+* Предобработка данных и feature engineering
+* Восстановление пропущенных значений пола — F1-score: 0,8350
+* RFM-анализ и сегментация клиентов методом K-Means
+* Оценка маркетинговых кампаний методом разности разностей (DiD) и t-тестом Уэлча
+* Модель склонности к покупке — ROC-AUC: 0,7405, Lift@10%: 4,25 на тестовой выборке
+* Формирование целевой аудитории из 919 клиентов
+* Документация, аналитический отчёт и презентация на русском и английском языках
+
+**Технологии:** Python · SQL · SQLite · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
+
+---
 
 ### 📊 [Conversion Prediction Service](https://github.com/ArturM99/conversion-prediction-service)
 
@@ -170,3 +193,7 @@ API / Batch Inference
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/artur-muradyan99/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArturM99)
+
+---
+
+🇬🇧 [Read in English](https://github.com/ArturM99/ArturM99/tree/main)
