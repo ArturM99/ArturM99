@@ -44,6 +44,9 @@ My current focus is on building practical ML services and pipelines using **Pyth
 * Feature engineering
 * Supervised machine learning
 * Classification & regression
+* Unsupervised learning & customer segmentation
+* RFM analysis & purchase propensity modeling
+* Statistical hypothesis testing & marketing campaign evaluation
 * Model evaluation & cross-validation
 * ML pipeline development
 * Model serialization
@@ -55,6 +58,25 @@ My current focus is on building practical ML services and pipelines using **Pyth
 ---
 
 ## 🚀 Featured Projects
+
+### 🏪 [Sports Retail Customer Analytics](https://github.com/ArturM99/sports-retail-customer-analytics)
+
+End-to-end customer analytics and machine learning project focused on customer segmentation, marketing campaign evaluation, and purchase propensity modeling.
+
+**Highlights:**
+
+* Analysis of 104,437 customers and 780,113 purchase records
+* Data preparation and feature engineering using SQLite, Pandas & Parquet
+* Gender classification with Random Forest — test F1-score: 0.8350
+* RFM segmentation with K-Means — four customer segments; the most valuable segment accounts for 59% of recorded spending
+* Evaluation of two marketing campaigns using Difference-in-Differences (DiD) and Welch's t-tests
+* Purchase propensity modeling — test ROC-AUC: 0.7405, Average Precision: 0.1003, Lift@10%: 4.25
+* Selection of a target audience of 919 customers for a personalized marketing campaign
+* English and Russian notebooks, analytical reports, and presentations
+
+**Tech:** Python · SQL · SQLite · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
+
+---
 
 ### 📊 [Conversion Prediction Service](https://github.com/ArturM99/conversion-prediction-service)
 
@@ -172,4 +194,4 @@ Workflow Automation
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArturM99)
 
 ---
-🇷🇺 [Читать на русском](https://github.com/ArturM99/ArturM99/tree/RU))
+🇷🇺 [Читать на русском](https://github.com/ArturM99/ArturM99/tree/RU)
