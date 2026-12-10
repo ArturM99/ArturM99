@@ -1,59 +1,82 @@
-# Hi, I'm Artur 👋
+# Hi, I'm Artur Muradyan 👋
 
-### 🤖 Machine Learning Engineer
+### 📊 Junior Data Analyst | 🤖 Junior ML Engineer
 
-I build end-to-end machine learning solutions — from data preprocessing and feature engineering to model development, evaluation, deployment, and ML workflow automation.
+Based in Yerevan, Armenia. I hold a bachelor's degree in Economics and Finance and have previous professional experience in banking and financial operations.
 
-My current focus is on building practical ML services and pipelines using **Python, Scikit-learn, FastAPI, Docker, and Apache Airflow**.
+I have completed two Skillbox courses in Data Analytics and Machine Learning. My portfolio combines business and customer analytics, statistical research, predictive modeling, and practical ML service development — from raw data to reports, APIs, and automated pipelines.
+
+**Open to Junior Data Analyst, BI Analyst, Junior ML Engineer, and Data Science internship opportunities in Armenia and remotely.**
+
+🇷🇺 [Читать на русском](https://github.com/ArturM99/ArturM99/tree/RU)
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### 💻 Programming & Data
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Parquet](https://img.shields.io/badge/Apache_Parquet-2679A9?style=for-the-badge)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
+### 📊 Analytics & Visualization
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 ### 🤖 Machine Learning
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge\&logo=python\&logoColor=white)
+### 🗄️ Databases
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
-### 🚀 Deployment & MLOps
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge\&logo=apache-airflow\&logoColor=white)
+### 🚀 ML Engineering & Monitoring
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ### 🔧 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
+Additional tools covered in coursework: Redash, Plotly, Postman.
 
 ---
 
-## 🧠 Core Skills
+## 🧠 Skills & Knowledge
 
-* Data preprocessing & cleaning
-* Exploratory Data Analysis
-* Feature engineering
-* Supervised machine learning
-* Classification & regression
-* Unsupervised learning & customer segmentation
-* RFM analysis & purchase propensity modeling
-* Statistical hypothesis testing & marketing campaign evaluation
-* Model evaluation & cross-validation
-* ML pipeline development
-* Model serialization
-* REST API & model serving
-* Batch inference
-* Workflow orchestration
-* MLOps fundamentals
+The following areas combine hands-on training, portfolio projects, and coursework. They do not imply commercial experience in Data Analytics or ML Engineering.
+
+### Data Analytics & Business Analytics
+- SQL (joins, aggregations, window functions), Excel (lookup functions, pivot tables), BI and reporting
+- Data preparation, data quality, integration, cleaning, EDA, visualization, ETL and data marts
+- Business metrics and KPI analysis, metric trees, HADI, marketing and product analytics
+- Funnel and cohort analysis, RFM segmentation, correlation, factor and association analysis
+- Statistics, hypothesis testing, A/B test design and interpretation, campaign evaluation
+- Analytical reporting, business recommendations and data storytelling
+
+### Machine Learning
+- Feature engineering, missing values, outliers, encoding and scaling
+- Supervised and unsupervised learning: classification, regression and clustering
+- Logistic regression, decision trees, Random Forest, SVC, K-Means and neural network fundamentals (MLP)
+- Model selection, cross-validation, hyperparameter tuning, F1, ROC-AUC, Lift and overfitting
+- scikit-learn pipelines and model serialization (dill, joblib)
+
+### ML Engineering & Data Foundations
+- REST API, model serving with FastAPI, batch inference and scheduled retraining
+- Docker Compose, Apache Airflow DAGs, model versioning and workflow orchestration
+- Service performance monitoring and load testing with Grafana
+- MLOps fundamentals, CRISP-DM, algorithms and data structures
+- Relational databases, ER diagrams, normalization, OLTP/OLAP, data warehouse and data lake fundamentals
 
 ---
 
@@ -61,137 +84,82 @@ My current focus is on building practical ML services and pipelines using **Pyth
 
 ### 🏪 [Sports Retail Customer Analytics](https://github.com/ArturM99/sports-retail-customer-analytics)
 
-End-to-end customer analytics and machine learning project focused on customer segmentation, marketing campaign evaluation, and purchase propensity modeling.
+End-to-end customer analytics and ML project covering customer segmentation, marketing campaign evaluation, and purchase propensity modeling.
 
-**Highlights:**
+- 104,437 customers and 780,113 purchase records analyzed
+- Gender classification with Random Forest: test F1 = 0.8350
+- RFM and K-Means: four segments; the highest-value segment accounts for 59% of recorded spending
+- Two campaigns evaluated using Difference-in-Differences and Welch's t-tests
+- Purchase propensity: test ROC-AUC = 0.7405, Average Precision = 0.1003, Lift@10% = 4.25
+- Selected 919 customers for targeted marketing; bilingual notebooks, report and presentation
 
-* Analysis of 104,437 customers and 780,113 purchase records
-* Data preparation and feature engineering using SQLite, Pandas & Parquet
-* Gender classification with Random Forest — test F1-score: 0.8350
-* RFM segmentation with K-Means — four customer segments; the most valuable segment accounts for 59% of recorded spending
-* Evaluation of two marketing campaigns using Difference-in-Differences (DiD) and Welch's t-tests
-* Purchase propensity modeling — test ROC-AUC: 0.7405, Average Precision: 0.1003, Lift@10%: 4.25
-* Selection of a target audience of 919 customers for a personalized marketing campaign
-* English and Russian notebooks, analytical reports, and presentations
+**Tech:** Python · SQL · SQLite · Pandas · NumPy · scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
 
-**Tech:** Python · SQL · SQLite · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
+### ⚙️ [Car Price Prediction — Airflow Pipeline](https://github.com/ArturM99/car-price-airflow-pipeline)
 
----
+Automated ML workflow for car price category classification.
+
+- Scheduled model retraining, comparison and cross-validation
+- Timestamp-based model versioning, batch inference and prediction export
+
+**Tech:** Python · scikit-learn · Apache Airflow · Docker
+
+### 🚗 [Car Price Prediction with Monitoring](https://github.com/ArturM99/car-price-prediction)
+
+ML service for used car price category classification (not exact price regression).
+
+- Data cleaning, feature engineering, model comparison and API deployment
+- Load testing and monitoring of request latency, CPU, memory and throughput
+- Docker Compose monitoring stack with MariaDB and Grafana
+
+**Tech:** Python · Pandas · scikit-learn · FastAPI · Docker Compose · MariaDB · Grafana
 
 ### 📊 [Conversion Prediction Service](https://github.com/ArturM99/conversion-prediction-service)
 
-ML service for predicting user conversion from Google Analytics session data.
+Predicts user conversion from Google Analytics session data.
 
-**Highlights:**
+- Pandas/Parquet data processing, custom preprocessing and feature engineering
+- scikit-learn model pipeline and FastAPI serving; ROC-AUC ≈ 0.65
 
-* Large-scale data processing with Pandas & Parquet
-* Feature engineering
-* Custom Scikit-learn preprocessing
-* Model training and evaluation
-* FastAPI model serving
-* ROC-AUC ≈ 0.65
+**Tech:** Python · Pandas · scikit-learn · FastAPI · Parquet
 
-**Tech:** Python · Pandas · Scikit-learn · FastAPI · Parquet
+### 💳 [Loan Approval Prediction Service](https://github.com/ArturM99/LoanService)
 
----
+Loan approval classification service.
 
-### 🚗 [Car Price Prediction](https://github.com/ArturM99/car-price-prediction)
+- Preprocessing, model comparison and cross-validation, automatic model selection
+- Serialized pipeline exposed through FastAPI REST endpoints
 
-End-to-end machine learning project for used car price prediction.
-
-**Highlights:**
-
-* Data cleaning & preprocessing
-* Exploratory Data Analysis
-* Feature engineering
-* Model comparison
-* Cross-validation
-* ML pipeline
-* Model serialization
-* FastAPI deployment
-
-**Tech:** Python · Pandas · Scikit-learn · FastAPI
+**Tech:** Python · scikit-learn · FastAPI
 
 ---
 
-### 💳 [LoanService](https://github.com/ArturM99/LoanService)
+## 🔄 Typical Workflows
 
-Machine learning classification service for loan approval prediction.
+**Data Analytics:** Business question → Data collection & quality checks → EDA → Metrics & statistical analysis → Visualization → Recommendations
 
-**Highlights:**
-
-* Data preprocessing
-* Feature engineering
-* Multiple classification models
-* Cross-validation
-* Automatic model selection
-* Model serialization
-* FastAPI REST API
-
-**Tech:** Python · Scikit-learn · FastAPI
+**Machine Learning:** Problem definition → Data preparation → Feature engineering → Training & validation → Model serialization → API / batch inference → Automation & monitoring
 
 ---
 
-### ⚙️ [Car Price Airflow Pipeline](https://github.com/ArturM99/car-price-airflow-pipeline)
+## 🎓 Education & Certifications
 
-Automated machine learning workflow orchestrated with Apache Airflow.
+**Skillbox / Lerna · 2025–2026**
+- Introduction to Data Science — Machine Learning Engineer specialization (completed; final project completed)
+- Data Analyst. Junior (completed; certificate awarded)
 
-**Highlights:**
-
-* Apache Airflow DAG
-* Scheduled model retraining
-* Model comparison & cross-validation
-* Model versioning
-* Batch inference
-* Automated ML workflow
-
-**Tech:** Python · Scikit-learn · Apache Airflow · Docker
-
----
-
-## 🔄 ML Workflow
-
-```text
-Raw Data
-   ↓
-Data Understanding
-   ↓
-Data Preprocessing
-   ↓
-EDA & Data Cleaning
-   ↓
-Feature Engineering
-   ↓
-Model Development
-   ↓
-Model Evaluation
-   ↓
-Model Serialization
-   ↓
-API / Batch Inference
-   ↓
-Workflow Automation
-```
+**Plekhanov Russian University of Economics**
+- Bachelor's degree in Economics and Finance
 
 ---
 
 ## 🎯 Current Focus
 
-* End-to-end Machine Learning
-* ML model development & evaluation
-* Feature engineering & data preprocessing
-* ML APIs & model serving
-* Automated ML pipelines
-* MLOps & workflow orchestration
-* Building practical ML systems
-
----
+- Applying data analysis and business metrics to real business questions
+- Customer and marketing analytics, experimentation and BI
+- Developing, evaluating and deploying ML models and automated workflows
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/artur-muradyan99/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArturM99)
-
----
-🇷🇺 [Читать на русском](https://github.com/ArturM99/ArturM99/tree/RU)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/artur-muradyan99/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArturM99)
