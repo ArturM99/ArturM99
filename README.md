@@ -47,14 +47,13 @@ I have completed two Skillbox courses in Data Analytics and Machine Learning. My
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 
 Additional tools covered in coursework: Redash, Plotly, Postman.
 
 ---
 
 ## 🧠 Skills & Knowledge
-
-The following areas combine hands-on training, portfolio projects, and coursework. They do not imply commercial experience in Data Analytics or ML Engineering.
 
 ### Data Analytics & Business Analytics
 - SQL (joins, aggregations, window functions), Excel (lookup functions, pivot tables), BI and reporting
@@ -106,7 +105,7 @@ Automated ML workflow for car price category classification.
 
 ### 🚗 [Car Price Prediction with Monitoring](https://github.com/ArturM99/car-price-prediction)
 
-ML service for used car price category classification (not exact price regression).
+ML service for classifying used cars into price categories.
 
 - Data cleaning, feature engineering, model comparison and API deployment
 - Load testing and monitoring of request latency, CPU, memory and throughput
