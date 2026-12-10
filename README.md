@@ -1,60 +1,81 @@
-# Привет, я Артур 👋
+# Привет, я Артур Мурадян 👋
 
-### 🤖 Machine Learning Engineer
+### 📊 Junior Data Analyst | 🤖 Junior ML Engineer
 
-Я создаю end-to-end решения в области машинного обучения — от подготовки данных и feature engineering до разработки и оценки моделей, их развёртывания и автоматизации ML-процессов.
+Живу в Ереване, Армения. Имею высшее экономическое образование (финансы и кредит) и предыдущий профессиональный опыт в банковской и финансовой сферах.
 
-Сейчас я сосредоточен на создании практических ML-сервисов и пайплайнов с использованием **Python, Scikit-learn, FastAPI, Docker и Apache Airflow**.
+Завершил два курса Skillbox по аналитике данных и машинному обучению. Моё портфолио объединяет бизнес- и клиентскую аналитику, статистические исследования, прогнозное моделирование и разработку ML-сервисов — от исходных данных до отчётов, API и автоматизированных пайплайнов.
+
+**Рассматриваю позиции Junior Data Analyst, BI Analyst, Junior ML Engineer и стажировки Data Science в Армении и удалённо.**
+
+EN [Read in English](https://github.com/ArturM99/ArturM99/tree/main)
 
 ---
 
 ## 🛠️ Технологический стек
 
-### 💻 Программирование и работа с данными
+### 💻 Программирование и данные
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Parquet](https://img.shields.io/badge/Apache_Parquet-2679A9?style=for-the-badge)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
+### 📊 Аналитика и визуализация
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 ### 🤖 Machine Learning
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikit-learn\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge\&logo=python\&logoColor=white)
+### 🗄️ Базы данных
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
-### 🚀 Deployment & MLOps
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge\&logo=apache-airflow\&logoColor=white)
+### 🚀 ML Engineering и мониторинг
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ### 🔧 Инструменты
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
+Дополнительные инструменты, изученные в рамках курсов: Redash, Plotly, Postman.
 
 ---
 
-## 🧠 Основные навыки
+## 🧠 Навыки и знания
 
-* Подготовка и очистка данных
-* Исследовательский анализ данных (EDA)
-* Feature engineering
-* Обучение моделей машинного обучения
-* Классификация и регрессия
-* Кластеризация и RFM-анализ
-* Прогнозирование склонности к покупке (Propensity Modeling)
-* Проверка статистических гипотез и A/B-тестирование
-* Оценка эффективности маркетинговых кампаний
-* Оценка моделей и cross-validation
-* Разработка ML-пайплайнов
-* Сохранение и повторное использование моделей
-* REST API и model serving
-* Batch inference
-* Автоматизация ML-процессов
-* Основы MLOps
+### Data Analytics & Business Analytics
+- SQL (JOIN, агрегации, оконные функции), Excel (функции поиска, сводные таблицы), BI и отчётность
+- Подготовка, качество, интеграция и очистка данных, EDA, визуализация, ETL и витрины данных
+- Бизнес-метрики и KPI, дерево метрик, HADI, маркетинговая и продуктовая аналитика
+- Анализ воронок и когорт, RFM-сегментация, корреляционный, факторный и ассоциативный анализ
+- Статистика, проверка гипотез, дизайн и интерпретация A/B-тестов, оценка маркетинговых кампаний
+- Аналитическая отчётность, бизнес-рекомендации и Data Storytelling
+
+### Machine Learning
+- Feature Engineering, обработка пропусков и выбросов, кодирование и масштабирование признаков
+- Обучение с учителем и без учителя: классификация, регрессия и кластеризация
+- Логистическая регрессия, деревья решений, Random Forest, SVC, K-Means, основы нейронных сетей (MLP)
+- Выбор моделей, кросс-валидация, подбор гиперпараметров, F1, ROC-AUC, Lift, переобучение
+- Пайплайны scikit-learn, сериализация моделей (dill, joblib)
+
+### ML Engineering и основы работы с данными
+- REST API, развёртывание моделей через FastAPI, пакетный инференс и переобучение по расписанию
+- Docker Compose, Apache Airflow DAG, версионирование моделей и автоматизация процессов
+- Мониторинг производительности сервисов и нагрузочное тестирование с Grafana
+- Основы MLOps, CRISP-DM, алгоритмы и структуры данных
+- Реляционные БД, ER-диаграммы, нормализация, OLTP/OLAP, основы Data Warehouse и Data Lake
 
 ---
 
@@ -62,138 +83,82 @@
 
 ### 🏪 [Sports Retail Customer Analytics](https://github.com/ArturM99/sports-retail-customer-analytics)
 
-Комплексный проект по анализу клиентской базы магазина спортивных товаров, сегментации клиентов, оценке маркетинговых кампаний и прогнозированию склонности к покупке.
+Комплексный проект по клиентской аналитике, сегментации, оценке маркетинговых кампаний и прогнозированию склонности к покупке.
 
-**Основные задачи и результаты:**
+- Анализ 104 437 клиентов и 780 113 записей о покупках
+- Классификация пола с Random Forest: F1 на тестовой выборке = 0,8350
+- RFM и K-Means: четыре сегмента; наиболее ценный сегмент обеспечивает 59% зафиксированных расходов
+- Оценка двух кампаний с помощью Difference-in-Differences и t-теста Уэлча
+- Модель склонности к покупке: ROC-AUC = 0,7405, Average Precision = 0,1003, Lift@10% = 4,25 на тестовой выборке
+- Выделены 919 клиентов для целевого маркетинга; ноутбуки, отчёт и презентация на двух языках
 
-* Анализ данных 104 437 клиентов и 780 113 товарных записей
-* Предобработка данных и feature engineering
-* Восстановление пропущенных значений пола — F1-score: 0,8350
-* RFM-анализ и сегментация клиентов методом K-Means
-* Оценка маркетинговых кампаний методом разности разностей (DiD) и t-тестом Уэлча
-* Модель склонности к покупке — ROC-AUC: 0,7405, Lift@10%: 4,25 на тестовой выборке
-* Формирование целевой аудитории из 919 клиентов
-* Документация, аналитический отчёт и презентация на русском и английском языках
+**Технологии:** Python · SQL · SQLite · Pandas · NumPy · scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
 
-**Технологии:** Python · SQL · SQLite · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · Parquet · Jupyter
+### ⚙️ [Car Price Prediction — Airflow Pipeline](https://github.com/ArturM99/car-price-airflow-pipeline)
 
----
+Автоматизированный ML-пайплайн классификации ценовой категории автомобилей.
+
+- Переобучение моделей по расписанию, сравнение и кросс-валидация
+- Версионирование моделей по времени, пакетный инференс и экспорт предсказаний
+
+**Технологии:** Python · scikit-learn · Apache Airflow · Docker
+
+### 🚗 [Car Price Prediction with Monitoring](https://github.com/ArturM99/car-price-prediction)
+
+ML-сервис классификации подержанных автомобилей по ценовым категориям.
+
+- Очистка данных, генерация признаков, сравнение моделей и развёртывание API
+- Нагрузочное тестирование и мониторинг задержки, CPU, памяти и количества запросов
+- Инфраструктура мониторинга на Docker Compose, MariaDB и Grafana
+
+**Технологии:** Python · Pandas · scikit-learn · FastAPI · Docker Compose · MariaDB · Grafana
 
 ### 📊 [Conversion Prediction Service](https://github.com/ArturM99/conversion-prediction-service)
 
-ML-сервис для прогнозирования конверсии пользователей на основе данных Google Analytics.
+Прогнозирование конверсии пользователей по данным сессий Google Analytics.
 
-**Основные задачи:**
+- Обработка данных Pandas/Parquet, кастомная предобработка и Feature Engineering
+- Пайплайн scikit-learn и развёртывание через FastAPI; ROC-AUC ≈ 0,65
 
-* Обработка больших объёмов данных с Pandas и Parquet
-* Feature engineering
-* Кастомная предобработка данных с использованием Scikit-learn
-* Обучение и оценка ML-модели
-* Развёртывание модели через FastAPI
-* ROC-AUC ≈ 0.65
+**Технологии:** Python · Pandas · scikit-learn · FastAPI · Parquet
 
-**Технологии:** Python · Pandas · Scikit-learn · FastAPI · Parquet
+### 💳 [Loan Approval Prediction Service](https://github.com/ArturM99/LoanService)
 
----
+Сервис классификации одобрения кредитных заявок.
 
-### 🚗 [Car Price Prediction](https://github.com/ArturM99/car-price-prediction)
+- Предобработка данных, сравнение моделей с кросс-валидацией и автоматический выбор лучшей модели
+- Сериализованный пайплайн, доступный через REST API на FastAPI
 
-End-to-end ML-проект для прогнозирования стоимости автомобилей.
-
-**Основные задачи:**
-
-* Очистка и подготовка данных
-* Exploratory Data Analysis
-* Feature engineering
-* Сравнение моделей
-* Cross-validation
-* Разработка ML-пайплайна
-* Сериализация модели
-* Развёртывание через FastAPI
-
-**Технологии:** Python · Pandas · Scikit-learn · FastAPI
+**Технологии:** Python · scikit-learn · FastAPI
 
 ---
 
-### 💳 [LoanService](https://github.com/ArturM99/LoanService)
+## 🔄 Типовые рабочие процессы
 
-ML-сервис для прогнозирования одобрения кредитных заявок.
+**Data Analytics:** Бизнес-задача → Сбор и проверка качества данных → EDA → Метрики и статистический анализ → Визуализация → Рекомендации
 
-**Основные задачи:**
-
-* Предобработка данных
-* Feature engineering
-* Обучение нескольких моделей классификации
-* Cross-validation
-* Автоматический выбор лучшей модели
-* Сериализация модели
-* REST API на FastAPI
-
-**Технологии:** Python · Scikit-learn · FastAPI
+**Machine Learning:** Постановка задачи → Подготовка данных → Feature Engineering → Обучение и валидация → Сериализация → API / пакетный инференс → Автоматизация и мониторинг
 
 ---
 
-### ⚙️ [Car Price Airflow Pipeline](https://github.com/ArturM99/car-price-airflow-pipeline)
+## 🎓 Образование и сертификаты
 
-Автоматизированный ML-пайплайн для прогнозирования категории стоимости автомобиля с использованием Apache Airflow.
+**Skillbox / Lerna · 2025–2026**
+- «Введение в Data Science» — специализация Machine Learning Engineer (курс и итоговый проект завершены)
+- Data Analyst. Junior (курс завершён, сертификат получен)
 
-**Основные задачи:**
-
-* Apache Airflow DAG
-* Плановое переобучение модели
-* Сравнение моделей и cross-validation
-* Автоматическое версионирование моделей
-* Batch inference
-* Автоматизация ML workflow
-
-**Технологии:** Python · Scikit-learn · Apache Airflow · Docker
-
----
-
-## 🔄 ML Workflow
-
-```text
-Raw Data
-   ↓
-Понимание данных
-   ↓
-Предобработка данных
-   ↓
-EDA и очистка
-   ↓
-Feature Engineering
-   ↓
-Разработка модели
-   ↓
-Оценка модели
-   ↓
-Сериализация модели
-   ↓
-API / Batch Inference
-   ↓
-Автоматизация ML-процессов
-```
+**Российский экономический университет им. Г. В. Плеханова**
+- Бакалавриат, экономика, финансы и кредит
 
 ---
 
 ## 🎯 Текущий фокус
 
-* End-to-end Machine Learning
-* Разработка и оценка ML-моделей
-* Feature engineering и подготовка данных
-* ML API и model serving
-* Автоматизированные ML-пайплайны
-* MLOps и orchestration
-* Разработка практических ML-систем
-
----
+- Применение аналитики и бизнес-метрик для решения бизнес-задач
+- Клиентская и маркетинговая аналитика, эксперименты и BI
+- Разработка, оценка и развёртывание ML-моделей и автоматизация пайплайнов
 
 ## 📫 Связаться со мной
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/artur-muradyan99/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/ArturM99)
-
----
-
-🇬🇧 [Read in English](https://github.com/ArturM99/ArturM99/tree/main)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/artur-muradyan99/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArturM99)
