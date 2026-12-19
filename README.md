@@ -118,7 +118,7 @@ ML service for classifying used cars into price categories.
 Predicts user conversion from Google Analytics session data.
 
 - Pandas/Parquet data processing, custom preprocessing and feature engineering
-- scikit-learn model pipeline and FastAPI serving; ROC-AUC ≈ 0.65
+- scikit-learn model pipeline and FastAPI serving; ROC-AUC ≈ 0.68
 
 **Tech:** Python · Pandas · scikit-learn · FastAPI · Parquet
 
