@@ -118,7 +118,7 @@ ML-сервис классификации подержанных автомоб
 Прогнозирование конверсии пользователей по данным сессий Google Analytics.
 
 - Обработка данных Pandas/Parquet, кастомная предобработка и Feature Engineering
-- Пайплайн scikit-learn и развёртывание через FastAPI; ROC-AUC ≈ 0,65
+- Пайплайн scikit-learn и развёртывание через FastAPI; ROC-AUC ≈ 0,68
 
 **Технологии:** Python · Pandas · scikit-learn · FastAPI · Parquet
 
